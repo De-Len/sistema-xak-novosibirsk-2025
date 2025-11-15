@@ -1,0 +1,9 @@
+/* src/pages/ChatPage/ChatPage.module.css */
+.chatPage {
+    min-height: 100vh;
+    background: #0B242C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}

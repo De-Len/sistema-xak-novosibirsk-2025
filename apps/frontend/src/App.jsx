@@ -1,12 +1,12 @@
 import './App.css'
-import LoginPage from "./pages/LoginPage/LoginPage.jsx";
-import ChatPage from "./pages/ChatPage/ChatPage.jsx";
+import Router from "./router/index.jsx";
+import { BrowserRouter } from 'react-router-dom'
 
 function App() {
     return (
-        <>
-            <ChatPage />
-        </>
+        <BrowserRouter>
+            <Router/>
+        </BrowserRouter>
     )
 }
 
