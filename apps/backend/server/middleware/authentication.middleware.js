@@ -22,12 +22,7 @@ authenticationMiddleware.use(
         throw createError(401, 'Неверный или просроченный токен');
       }
 
-      req.user = {
-        id: payload.id,
-        email: payload.email,
-        name: payload.name,
-      };
-
+      req.user = { id: payload.id };
       next();
     });
   }),

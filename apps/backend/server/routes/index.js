@@ -4,15 +4,15 @@ const router = require('express').Router();
 const routerChat = require('./chat.router')
 const routerAuth = require('./auth.router');
 const routerToken = require('./tokens.router');
+const routerState = require('./state.router');
 const authenticationMiddleware = require('../middleware/authentication.middleware');
+
 
 router.use('/auth', routerAuth);
 router.use('/api', authenticationMiddleware);
 router.use('/api/token', routerToken);
 router.use('/api/chat', routerChat);
-router.get('/', (req, res) => {
-  res.json({ message: 'Express server is running!' });
-});
+router.use('/api/state', routerState);
 
 router.use((req, res, next) => {
   next(createError(404, 'Page not Found'));

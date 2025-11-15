@@ -12,18 +12,21 @@ module.exports = (sequelize, DataTypes) => {
       },
       summary: {
         type: DataTypes.STRING,
-        allowNull: false,
+        allowNull: true,
       },
       recommendations: {
-        type: DataTypes.STRING,
+        type: DataTypes.ARRAY(DataTypes.STRING),
         allowNull: false,
       },
       status: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.ARRAY(DataTypes.FLOAT),
         allowNull: false,
       }
     },
-    {},
+    {
+      tableName: 'UsersState',
+      freezeTableName: true,
+    },
   );
 
   UsersState.associate = function (models) {
