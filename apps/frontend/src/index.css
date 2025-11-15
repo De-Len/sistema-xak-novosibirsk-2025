@@ -30,7 +30,7 @@ body {
     min-width: 320px;
     min-height: 100vh;
     background-color: #0B242C;
-    background-image: url("/public/background.svg")
+    background-image: url("/background.svg")
 }
 
 h1 {

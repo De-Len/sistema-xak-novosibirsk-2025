@@ -1,0 +1,89 @@
+.report-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px;
+    background: #0A2A33;
+    color: white;
+}
+
+.report-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.report-bars {
+    max-width: 700px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.bar-block {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bar-label {
+    font-size: 16px;
+}
+
+.bar-bg {
+    width: 100%;
+    height: 14px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.bar-bg.big {
+    height: 20px;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 14px;
+}
+
+.bar-fill.green {
+    background: #3EE784;
+}
+
+.bar-fill.red {
+    background: #FF4E4E;
+}
+
+.big-bar-section {
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.recommendations {
+    max-width: 900px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.rec-title {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.rec-block {
+    background: rgba(255,255,255,0.08);
+    padding: 24px;
+    border-radius: 24px;
+}
+
+.rec-block h3 {
+    color: #4AEDA1;
+    margin-bottom: 8px;
+}
+
+.rec-block p {
+    opacity: 0.8;
+}

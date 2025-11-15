@@ -1,7 +1,99 @@
-.p-sidebar {
-    width: 10rem;
+.navigation-sidebar {
+    width: 147px;
+    background-color: #0B242C;
+    border-radius: 32px;
+    margin: 16px;
+    height: calc(100vh - 32px);
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
-.p-sidebar-header {
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 0;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-title {
     display: none;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    align-items: center;
+}
+
+.nav-button {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 12px !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.nav-button .p-button-label {
+    display: none !important;
+}
+
+.nav-button .p-button-icon {
+    margin: 0 !important;
+}
+
+.nav-button.active {
+    background: linear-gradient(135deg, 
+        rgba(22, 22, 22, 0.1) 0%, 
+        rgba(1, 253, 94, 0.5) 50%, 
+        #03FE72 100%) !important;
+    color: white !important;
+    box-shadow: 0 2px 8px rgba(3, 254, 114, 0.3),
+                0 0 0 1px rgba(3, 254, 114, 0.4) inset,
+                0 0 0 1px rgba(3, 254, 114, 0.2);
+    border: 1px solid rgba(3, 254, 114, 0.5) !important;
+    position: relative;
+}
+
+.nav-button.active::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    right: -1px;
+    bottom: -1px;
+    border-radius: 12px;
+    border: 1px solid rgba(3, 254, 114, 0.6);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.nav-button:not(.active) {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.nav-button:hover:not(.active) {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.chat-content {
+    margin-left: 147px;
+    padding: 2rem;
+    min-height: 100vh;
 }
