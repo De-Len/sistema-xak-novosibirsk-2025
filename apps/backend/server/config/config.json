@@ -1,5 +1,7 @@
 {
   "refreshTokenLifeTime": 5184000,
   "accessTokenLifeTime": 7200,
-  "secret": "VerySecretPI-231"
+  "secret": "VerySecretPI-231",
+  "api_key": "secret-key-for-systema-hackathon",
+  "api_url": "https://yearly-flexible-canvasback.cloudpub.ru"
 }
