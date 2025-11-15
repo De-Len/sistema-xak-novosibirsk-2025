@@ -9,4 +9,5 @@ module.exports = {
   refreshToken: token.refreshToken,
   sendStandardQuery: chat.sendQuery,
   getState: state.getState,
+  getStateDepartment: state.getStateDepartment,
 }

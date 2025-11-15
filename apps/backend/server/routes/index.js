@@ -7,7 +7,6 @@ const routerToken = require('./tokens.router');
 const routerState = require('./state.router');
 const authenticationMiddleware = require('../middleware/authentication.middleware');
 
-
 router.use('/auth', routerAuth);
 router.use('/api', authenticationMiddleware);
 router.use('/api/token', routerToken);

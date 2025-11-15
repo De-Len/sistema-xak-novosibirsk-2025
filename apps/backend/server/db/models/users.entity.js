@@ -72,6 +72,11 @@ module.exports = (sequelize, DataTypes) => {
       lastVacation: {
         type: DataTypes.DATE,
         allowNull: true,
+      },
+      departmentId: {
+        type: DataTypes.INTEGER,
+        unique: false,
+        allowNull: false,
       }
     },
   );
@@ -83,6 +88,7 @@ module.exports = (sequelize, DataTypes) => {
     Users.belongsTo(models.CertificationStatus, {foreignKey: 'certificationStatusId'})
     Users.belongsTo(models.JobTitles, {foreignKey: 'jobTitleId'})
     Users.belongsTo(models.Cities, {foreignKey: 'cityId'})
+    Users.belongsTo(models.Departments, {foreignKey: 'departmentId'})
   }
 
   return Users;
