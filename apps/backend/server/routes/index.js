@@ -1,6 +1,7 @@
 const createError = require('http-errors');
 const { BaseError } = require('sequelize');
 const router = require('express').Router();
+const routerChat = require('./chat.router')
 const routerAuth = require('./auth.router');
 const routerToken = require('./tokens.router');
 const authenticationMiddleware = require('../middleware/authentication.middleware');
@@ -8,6 +9,7 @@ const authenticationMiddleware = require('../middleware/authentication.middlewar
 router.use('/auth', routerAuth);
 router.use('/api', authenticationMiddleware);
 router.use('/api/token', routerToken);
+router.use('/api/chat', routerChat);
 router.get('/', (req, res) => {
   res.json({ message: 'Express server is running!' });
 });
