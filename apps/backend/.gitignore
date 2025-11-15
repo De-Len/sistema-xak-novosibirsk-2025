@@ -1,0 +1,10 @@
+# Ignore node modules
+/node_modules
+/logs
+.env
+# Ignore IDE and build tools
+.idea
+.vscode
+winston.log
+parser.txt
+notFoundInH.txt
