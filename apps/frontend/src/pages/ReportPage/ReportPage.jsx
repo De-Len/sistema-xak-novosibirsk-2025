@@ -87,40 +87,40 @@ const ReportPage = () => {
               <div className="rp-metric-row">
                 <span className="rp-metric-label">Эмоциональное истощение</span>
                 <div className="rp-metric-bar">
-                  <ProgressBar value={emotional_exhaustion} color="green"/>
+                  <ProgressBar value={emotional_exhaustion}/>
                   <div className="rp-metric-scale">
                     <span>[ 0 | 15 ]</span>
                     <span>[ 16 | 24 ]</span>
                     <span>[ 25 | 54 ]</span>
                   </div>
                 </div>
-                <span className="rp-metric-value">€</span>
+                <span className="rp-metric-value">{emotional_exhaustion}</span>
               </div>
 
               <div className="rp-metric-row">
                 <span className="rp-metric-label">Деперсонализация</span>
                 <div className="rp-metric-bar">
-                  <ProgressBar value={depersonalization} color="red"/>
+                  <ProgressBar value={depersonalization}/>
                   <div className="rp-metric-scale">
                     <span>[ 0 | 15 ]</span>
                     <span>[ 16 | 24 ]</span>
                     <span>[ 25 | 54 ]</span>
                   </div>
                 </div>
-                <span className="rp-metric-value rp-metric-value--danger">{depersonalization}</span>
+                <span className="rp-metric-value">{depersonalization}</span>
               </div>
 
               <div className="rp-metric-row">
                 <span className="rp-metric-label">Редукция проф. достижений</span>
                 <div className="rp-metric-bar">
-                  <ProgressBar value={reduction_of_achievements} color="red"/>
+                  <ProgressBar value={reduction_of_achievements}/>
                   <div className="rp-metric-scale">
                     <span>[ 0 | 15 ]</span>
                     <span>[ 16 | 24 ]</span>
                     <span>[ 25 | 54 ]</span>
                   </div>
                 </div>
-                <span className="rp-metric-value rp-metric-value--danger">{reduction_of_achievements}</span>
+                <span className="rp-metric-value">{reduction_of_achievements}</span>
               </div>
             </div>
           </section>
