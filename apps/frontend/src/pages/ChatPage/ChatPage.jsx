@@ -47,7 +47,7 @@ const ChatPage = () => {
                     </div>
                 </div>
             </nav>
-            <Chat/>
+            <Chat />
         </div>
     );
 };
