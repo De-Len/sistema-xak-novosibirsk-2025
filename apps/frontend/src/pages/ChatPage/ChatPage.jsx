@@ -2,16 +2,26 @@
 import React from 'react';
 import Chat from '../../components/Chat/Chat';
 import styles from './ChatPage.module.css';
-import { IconMessageCircle, IconDashboard, IconReport } from '@tabler/icons-react';
+import {IconDashboard, IconMessageCircle, IconReport} from '@tabler/icons-react';
 import {Button} from "primereact/button";
+import {useLocation, useNavigate} from "react-router-dom";
 
-const ChatPage = ({currentPage, navigateTo}) => {
+const ChatPage = () => {
+    const navigate = useNavigate();
+    const location = useLocation();
+
+    // Определяем текущую страницу из пути
+    const currentPage = location.pathname.split('/')[1] || 'chat';
+
     const menuItems = [
-        { id: 'chat', label: 'Чат', icon: IconMessageCircle },
-        { id: 'dashboard', label: 'Дашборд', icon: IconDashboard },
-        { id: 'report', label: 'Отчёт', icon: IconReport },
+        {id: 'chat', label: 'Чат', icon: IconMessageCircle, path: '/chat'},
+        {id: 'dashboard', label: 'Дашборд', icon: IconDashboard, path: '/dashboard'},
+        {id: 'report', label: 'Отчёт', icon: IconReport, path: '/report'},
     ];
 
+    const handleNavigation = (path) => {
+        navigate(path);
+    };
 
     return (
         <div className={styles.chatPage}>
@@ -24,21 +34,20 @@ const ChatPage = ({currentPage, navigateTo}) => {
                             return (
                                 <Button
                                     key={item.id}
-                                    icon={<Icon size={24} />}
-                                    onClick={() => navigateTo(item.id)}
+                                    icon={<Icon size={24}/>}
+                                    onClick={() => handleNavigation(item.path)}
                                     className={`nav-button ${isActive ? 'active' : ''}`}
                                     severity={isActive ? 'info' : 'secondary'}
                                     text
                                     tooltip={item.label}
-                                    tooltipOptions={{ position: 'right' }}
+                                    tooltipOptions={{position: 'right'}}
                                 />
                             );
                         })}
                     </div>
                 </div>
             </nav>
-
-            <Chat />
+            <Chat/>
         </div>
     );
 };

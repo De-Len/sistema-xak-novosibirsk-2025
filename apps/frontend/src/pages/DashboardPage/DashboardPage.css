@@ -1,0 +1,169 @@
+.dashboard-container {
+    font-family: Arial, sans-serif;
+    color: white;
+    background-color: #1D232B;
+    padding: 20px;
+}
+
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-controls {
+    display: flex;
+    gap: 20px;
+}
+
+.control {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    color: black;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.share-btn, .excel-btn {
+    padding: 8px 16px;
+    background-color: #0075FF;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.date-section {
+    margin-bottom: 20px;
+}
+
+.date-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.date-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.date-buttons button, .date-range button {
+    padding: 8px 16px;
+    background-color: #2A353E;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.date-buttons button.active {
+    background-color: #1F262D; /* Darker background for the active button */
+}
+
+.date-range {
+    margin-left: auto; /* Push the date range button to the far right */
+}
+
+.date-range button {
+    background-color: #2A353E;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.emotion-stats {
+    margin-top: 30px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.department {
+    background-color: #2A353E;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.department.high {
+    background-color: #4CAF50; /* Green for high scores */
+}
+
+.department.low {
+    background-color: #F44336; /* Red for low scores */
+}
+
+.department span {
+    display: block;
+}
+
+.test-result {
+    margin-top: 20px;
+}
+
+.test-result p {
+    font-size: 16px;
+}
+
+.test-result span {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.average-index {
+    margin-top: 20px;
+}
+
+.average-index p {
+    font-size: 16px;
+}
+
+.average-index span {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.stress-depression {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.stat {
+    background-color: #2A353E;
+    padding: 20px;
+    border-radius: 4px;
+    width: 48%;
+}
+
+.graph {
+    background-color: #4E5C66;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+.percentage {
+    font-size: 16px;
+    color: #61DAFB;
+}
