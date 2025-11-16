@@ -96,7 +96,7 @@ const Chat = () => {
 
       // === НОВОЕ: проверка is_analysis === true ===
       if (data.is_analysis) {
-        navigate('/report'); // перенаправляем пользователя
+        navigate('/report', { state: data }); // передаем весь объект
       }
 
     } catch (err) {
